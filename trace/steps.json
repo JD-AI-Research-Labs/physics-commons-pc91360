@@ -1,0 +1,36 @@
+{
+  "problem": "PC-91360",
+  "scope": "Selected technical tool input and output excerpts from the primary session, UTC. Development checks followed by the final verification program and its digest. Parallel sessions omitted.",
+  "events": [
+    {
+      "start_utc": "2026-12-29T23:32:02.642Z",
+      "input_excerpt": "python3.11 -IB check.py",
+      "returned_utc": "2026-12-29T23:32:02.764Z",
+      "output_excerpt": "aligned boxes 7 89\nnonaligned intervals and margin in millionths (floor) 370 343\nproduct 49/625 intercept 89691373/1176000000\nproduct 13/100 intercept 468397/6000000"
+    },
+    {
+      "start_utc": "2026-12-29T23:33:41.436Z",
+      "input_excerpt": "print(A,I,T*T*a*(a+2*T)-Q(1,8))",
+      "returned_utc": "2026-12-29T23:33:41.500Z",
+      "output_excerpt": "13169/38400 891/8000 13/1000"
+    },
+    {
+      "start_utc": "2026-12-29T23:34:30.364Z",
+      "input_excerpt": "python3.11 -IB check.py",
+      "returned_utc": "2026-12-29T23:34:30.517Z",
+      "output_excerpt": "sharp from mean 21/50 with products at least 49/625\nsharp from mean 1/2 with products at least 1/16\nsharp from mean 3/5 with products at least 51/1000\nsharp from mean 7/10 with products at least 43/1000\nsharp from mean 3/4 with products at least 39/1000"
+    },
+    {
+      "start_utc": "2026-12-29T23:36:22.306Z",
+      "input_excerpt": "python3.11 -IB check.py",
+      "returned_utc": "2026-12-29T23:36:22.461Z",
+      "output_excerpt": "aligned boxes 7 89\nnonaligned intervals and margin in millionths (floor) 370 343\nproduct 49/625 intercept 89691373/1176000000\nproduct 13/100 intercept 468397/6000000\nsharp from mean 21/50 with products at least 49/625\nsharp from mean 1/2 with products at least 1/16\nsharp from mean 3/5 with products at least 51/1000\nsharp from mean 7/10 with products at least 43/1000\nsharp from mean 3/4 with products at least 39/1000\ncluster endpoint margins 7335636306371/884736000000000000 4668270767/110592000000000"
+    },
+    {
+      "start_utc": "2026-12-29T23:36:22.306Z",
+      "input_excerpt": "shasum -a 256 check.py",
+      "returned_utc": "2026-12-29T23:36:22.461Z",
+      "output_excerpt": "02ac62f6466fc16c16e7f539f3ac2d870b61acd51c0a3a3cb1362cc5053feee2  check.py"
+    }
+  ]
+}
